@@ -1,0 +1,4 @@
+evals/last_run.json
+__pycache__/
+*.pyc
+.env

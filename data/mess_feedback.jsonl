@@ -1,0 +1,60 @@
+{"date": "2026-11-30", "meal": "breakfast", "rating": 4, "comment": "Idli was soft and fresh.", "room": "A-101"}
+{"date": "2026-11-30", "meal": "breakfast", "rating": 3, "comment": "Chutney too salty.", "room": "A-108"}
+{"date": "2026-11-30", "meal": "breakfast", "rating": 2, "comment": "Sambar was very salty today.", "room": "A-112"}
+{"date": "2026-11-30", "meal": "breakfast", "rating": 3, "comment": "Okay, but the chutney is salty.", "room": "B-204"}
+{"date": "2026-11-30", "meal": "breakfast", "rating": 3, "comment": "Pongal was fine.", "room": "B-210"}
+{"date": "2026-11-30", "meal": "lunch", "rating": 2, "comment": "Rice was undercooked.", "room": "B-215"}
+{"date": "2026-11-30", "meal": "lunch", "rating": 2, "comment": "Rice was hard and undercooked.", "room": "C-301"}
+{"date": "2026-11-30", "meal": "lunch", "rating": 3, "comment": "Curry fine but rice undercooked.", "room": "C-306"}
+{"date": "2026-11-30", "meal": "lunch", "rating": 4, "comment": "Good rasam.", "room": "C-311"}
+{"date": "2026-11-30", "meal": "lunch", "rating": 3, "comment": "Average meal.", "room": "D-402"}
+{"date": "2026-11-30", "meal": "dinner", "rating": 2, "comment": "Chapati was cold.", "room": "A-101"}
+{"date": "2026-11-30", "meal": "dinner", "rating": 2, "comment": "Food served cold again.", "room": "A-108"}
+{"date": "2026-11-30", "meal": "dinner", "rating": 3, "comment": "Kurma okay, chapati cold.", "room": "A-112"}
+{"date": "2026-11-30", "meal": "dinner", "rating": 4, "comment": "Tasty kurma.", "room": "B-204"}
+{"date": "2026-11-30", "meal": "dinner", "rating": 4, "comment": "Good.", "room": "B-210"}
+{"date": "2026-12-01", "meal": "breakfast", "rating": 2, "comment": "Breakfast was late, missed my bus.", "room": "B-215"}
+{"date": "2026-12-01", "meal": "breakfast", "rating": 2, "comment": "Served 20 minutes late.", "room": "C-301"}
+{"date": "2026-12-01", "meal": "breakfast", "rating": 3, "comment": "Late but tasty dosa.", "room": "C-306"}
+{"date": "2026-12-01", "meal": "breakfast", "rating": 4, "comment": "Dosa was nice.", "room": "C-311"}
+{"date": "2026-12-01", "meal": "breakfast", "rating": 3, "comment": "Fine.", "room": "D-402"}
+{"date": "2026-12-01", "meal": "lunch", "rating": 1, "comment": "Found an insect in the sambar.", "room": "A-101"}
+{"date": "2026-12-01", "meal": "lunch", "rating": 1, "comment": "Insect in my plate, very bad.", "room": "A-108"}
+{"date": "2026-12-01", "meal": "lunch", "rating": 2, "comment": "Saw an insect near the rice vessel.", "room": "A-112"}
+{"date": "2026-12-01", "meal": "lunch", "rating": 3, "comment": "Poriyal was good.", "room": "B-204"}
+{"date": "2026-12-01", "meal": "lunch", "rating": 3, "comment": "Okay.", "room": "B-210"}
+{"date": "2026-12-01", "meal": "dinner", "rating": 2, "comment": "Dal was watery.", "room": "B-215"}
+{"date": "2026-12-01", "meal": "dinner", "rating": 2, "comment": "Watery dal and no taste.", "room": "C-301"}
+{"date": "2026-12-01", "meal": "dinner", "rating": 3, "comment": "Dal watery, rest fine.", "room": "C-306"}
+{"date": "2026-12-01", "meal": "dinner", "rating": 4, "comment": "Good parotta.", "room": "C-311"}
+{"date": "2026-12-01", "meal": "dinner", "rating": 4, "comment": "Nice.", "room": "D-402"}
+{"date": "2026-12-02", "meal": "breakfast", "rating": 1, "comment": "Upma was stale and smelled bad.", "room": "A-101"}
+{"date": "2026-12-02", "meal": "breakfast", "rating": 2, "comment": "Stale upma.", "room": "A-108"}
+{"date": "2026-12-02", "meal": "breakfast", "rating": 2, "comment": "Tasted stale, stomach upset later.", "room": "A-112"}
+{"date": "2026-12-02", "meal": "breakfast", "rating": 3, "comment": "Tea was fine.", "room": "B-204"}
+{"date": "2026-12-02", "meal": "breakfast", "rating": 3, "comment": "Okay.", "room": "B-210"}
+{"date": "2026-12-02", "meal": "lunch", "rating": 2, "comment": "Too oily.", "room": "B-215"}
+{"date": "2026-12-02", "meal": "lunch", "rating": 3, "comment": "Poriyal very oily.", "room": "C-301"}
+{"date": "2026-12-02", "meal": "lunch", "rating": 2, "comment": "Oily curry again.", "room": "C-306"}
+{"date": "2026-12-02", "meal": "lunch", "rating": 4, "comment": "Good curd rice.", "room": "C-311"}
+{"date": "2026-12-02", "meal": "lunch", "rating": 4, "comment": "Nice lunch.", "room": "D-402"}
+{"date": "2026-12-02", "meal": "dinner", "rating": 1, "comment": "Hair in the chapati.", "room": "A-101"}
+{"date": "2026-12-02", "meal": "dinner", "rating": 2, "comment": "Found hair in the kurma.", "room": "A-108"}
+{"date": "2026-12-02", "meal": "dinner", "rating": 3, "comment": "Taste okay, but someone found hair.", "room": "A-112"}
+{"date": "2026-12-02", "meal": "dinner", "rating": 4, "comment": "Good dinner.", "room": "B-204"}
+{"date": "2026-12-02", "meal": "dinner", "rating": 3, "comment": "Fine.", "room": "B-210"}
+{"date": "2026-12-03", "meal": "breakfast", "rating": 5, "comment": "Excellent poori.", "room": "B-215"}
+{"date": "2026-12-03", "meal": "breakfast", "rating": 4, "comment": "Very good.", "room": "C-301"}
+{"date": "2026-12-03", "meal": "breakfast", "rating": 4, "comment": "Tasty and on time.", "room": "C-306"}
+{"date": "2026-12-03", "meal": "breakfast", "rating": 5, "comment": "Best breakfast this week.", "room": "C-311"}
+{"date": "2026-12-03", "meal": "breakfast", "rating": 4, "comment": "Good.", "room": "D-402"}
+{"date": "2026-12-03", "meal": "lunch", "rating": 2, "comment": "Quantity was less, still hungry.", "room": "A-101"}
+{"date": "2026-12-03", "meal": "lunch", "rating": 2, "comment": "Less quantity of rice.", "room": "A-108"}
+{"date": "2026-12-03", "meal": "lunch", "rating": 3, "comment": "Tasty but small quantity.", "room": "A-112"}
+{"date": "2026-12-03", "meal": "lunch", "rating": 3, "comment": "Good sambar.", "room": "B-204"}
+{"date": "2026-12-03", "meal": "lunch", "rating": 4, "comment": "Fine.", "room": "B-210"}
+{"date": "2026-12-03", "meal": "dinner", "rating": 2, "comment": "Too salty.", "room": "B-215"}
+{"date": "2026-12-03", "meal": "dinner", "rating": 3, "comment": "Salty kurma.", "room": "C-301"}
+{"date": "2026-12-03", "meal": "dinner", "rating": 2, "comment": "Very salty dal.", "room": "C-306"}
+{"date": "2026-12-03", "meal": "dinner", "rating": 4, "comment": "Good chapati.", "room": "C-311"}
+{"date": "2026-12-03", "meal": "dinner", "rating": 4, "comment": "Nice.", "room": "D-402"}
